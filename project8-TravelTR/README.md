@@ -8,22 +8,6 @@
 
 ---
 
-## Sommaire
-
-- [Fonctionnalités](#fonctionnalités)
-- [Technologies](#technologies)
-- [Architecture](#architecture)
-- [Installation](#installation)
-- [Configuration](#configuration)
-- [Lancer l'application](#lancer-lapplication)
-- [Tests](#tests)
-- [Sécurité](#sécurité)
-- [Captures d'écran](#captures-décran)
-- [API REST](#api-rest)
-- [Pistes d'amélioration](#pistes-damélioration)
-- [Auteure](#auteure)
-- [Crédits](#crédits)
-
 ## Fonctionnalités
 
 | Page | Description |
@@ -135,52 +119,8 @@ cp backend/.env.example backend/.env
 | `SESSION_TTL_HOURS` | Durée de vie d'une session | `168` (7 jours) |
 | `TRUST_PROXY` | Nombre de proxys inverses de confiance | `0` |
 
-Aucune clé secrète à fournir : les jetons de session et CSRF sont générés aléatoirement. La base de données et le catalogue de démonstration sont créés automatiquement au premier démarrage.
 
-> ⚠️ Ne commitez jamais le fichier `.env`. Tout ce qui est intégré au frontend Angular est public : n'y placez aucun secret.
 
-## Lancer l'application
-
-### Développement (deux terminaux)
-
-**Terminal 1 : API**
-
-```bash
-npm run dev:api
-```
-
-**Terminal 2 : Angular**
-
-```bash
-npm run dev:web
-```
-
-- Frontend : http://localhost:4200
-- API : http://localhost:3000
-
-### Production
-
-```bash
-npm run build
-NODE_ENV=production COOKIE_SECURE=true npm start
-```
-
-Sous Windows CMD, définissez les variables d'environnement séparément avant `npm start`. Pour un vrai déploiement, utilisez HTTPS avec un reverse proxy (Nginx, Caddy) et configurez `TRUST_PROXY`.
-
-### Réinitialiser la base de démonstration
-
-```bash
-npm --prefix backend run seed -- --reset
-```
-
-## Tests
-
-```bash
-npm test            # tests de l'API (37) et tests unitaires Angular (13)
-npm run test:e2e    # tests de bout en bout
-```
-
-Les tests de bout en bout nécessitent Chrome (chemin défini par `CHROME_PATH`), l'API lancée sur le port 3000 et le build d'Angular.
 
 ## Sécurité
 
@@ -199,21 +139,10 @@ Le détail est dans [`docs/SECURITE.md`](docs/SECURITE.md). En résumé :
 
 ## Captures d'écran
 
-| Accueil | Destinations |
-|---|---|
-| <img src="docs/screenshots/01-accueil.png" alt="Page d'accueil" width="420"> | <img src="docs/screenshots/02-destinations.png" alt="Catalogue des destinations" width="420"> |
+<img width="1265" height="917" alt="Capture d&#39;écran 2026-12-17 225128" src="https://github.com/user-attachments/assets/c979f8b5-093c-4b31-9f37-70c76642c294" />
+<img width="1467" height="912" alt="Capture d&#39;écran 2026-12-17 225051" src="https://github.com/user-attachments/assets/964416ab-113a-4354-9da7-0407c4e42494" />
+<img width="1317" height="917" alt="Capture d&#39;écran 2026-12-17 225033" src="https://github.com/user-attachments/assets/bdb0dc28-5b76-4d60-a30a-5fde388129a8" />
 
-| Détails d'une destination | Connexion |
-|---|---|
-| <img src="docs/screenshots/03-detail.png" alt="Détails d'une destination" width="420"> | <img src="docs/screenshots/04-connexion.png" alt="Page de connexion" width="420"> |
-
-| Réservation | Mes réservations |
-|---|---|
-| <img src="docs/screenshots/06-reservation.png" alt="Page de réservation" width="420"> | <img src="docs/screenshots/07-mes-reservations.png" alt="Mes réservations" width="420"> |
-
-**Version mobile**
-
-<img src="docs/screenshots/11-mobile-accueil.png" alt="Accueil sur mobile" width="260">
 
 ## API REST
 
@@ -243,8 +172,4 @@ Toutes les routes sont préfixées par `/api`. Les requêtes qui modifient des d
 - Intégration d'un vrai paiement en ligne
 - Notifications par e-mail (confirmation, annulation)
 - Pipeline CI/CD (tests automatiques à chaque commit)
-## captures
-<img width="1265" height="917" alt="Capture d&#39;écran 2026-12-17 225128" src="https://github.com/user-attachments/assets/c979f8b5-093c-4b31-9f37-70c76642c294" />
-<img width="1467" height="912" alt="Capture d&#39;écran 2026-12-17 225051" src="https://github.com/user-attachments/assets/964416ab-113a-4354-9da7-0407c4e42494" />
-<img width="1317" height="917" alt="Capture d&#39;écran 2026-12-17 225033" src="https://github.com/user-attachments/assets/bdb0dc28-5b76-4d60-a30a-5fde388129a8" />
 
