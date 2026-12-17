@@ -142,6 +142,8 @@ Le détail est dans [`docs/SECURITE.md`](docs/SECURITE.md). En résumé :
 <img width="1265" height="917" alt="Capture d&#39;écran 2026-12-17 225128" src="https://github.com/user-attachments/assets/c979f8b5-093c-4b31-9f37-70c76642c294" />
 <img width="1467" height="912" alt="Capture d&#39;écran 2026-12-17 225051" src="https://github.com/user-attachments/assets/964416ab-113a-4354-9da7-0407c4e42494" />
 <img width="1317" height="917" alt="Capture d&#39;écran 2026-12-17 225033" src="https://github.com/user-attachments/assets/bdb0dc28-5b76-4d60-a30a-5fde388129a8" />
+<img width="1366" height="906" alt="image" src="https://github.com/user-attachments/assets/75117f28-75e1-4ae1-94a3-2f4adb83bbd7" />
+
 
 
 ## API REST
