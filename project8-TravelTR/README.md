@@ -3,8 +3,8 @@
 **Travel TR** est une application web full-stack de réservation de voyages : catalogue de destinations avec recherche et filtres, pages de détails, comptes utilisateurs et gestion des réservations. L'interface est en français et s'adapte aux ordinateurs, tablettes et téléphones.
 
 > **Projet académique / démonstration :** les destinations, prix, dates et adresses sont fictifs. Aucun paiement réel n'est géré.
+<img width="1312" height="916" alt="Capture d&#39;écran 2026-12-17 225150" src="https://github.com/user-attachments/assets/6a8bcd86-eb84-4c67-add8-c21aac8ccfe4" />
 
-![Page d'accueil de Travel TR](docs/screenshots/01-accueil.png)
 
 ---
 
@@ -243,3 +243,5 @@ Toutes les routes sont préfixées par `/api`. Les requêtes qui modifient des d
 - Intégration d'un vrai paiement en ligne
 - Notifications par e-mail (confirmation, annulation)
 - Pipeline CI/CD (tests automatiques à chaque commit)
+## captures
+<img width="1265" height="917" alt="Capture d&#39;écran 2026-12-17 225128" src="https://github.com/user-attachments/assets/c979f8b5-093c-4b31-9f37-70c76642c294" />
